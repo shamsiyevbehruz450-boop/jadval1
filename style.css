@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #ffffff; /* orqa fon kulrang */
+}
+
+
+
+/* Jadval stili */
+.payment-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f9f9f9; /* jadvalning o‘z foni, biroz yengilroq kulrang */
+}
+
+.payment-table th, .payment-table td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: left;
+}
+
+.payment-table thead {
+    background-color: #e0e0e0; /* sarlavha fon rangi */
+}
+
+.payment-table tbody tr:nth-child(even) {
+    background-color: #f0f0f0; /* navbatdagi qatorlar biroz farq qiladi */
+}
